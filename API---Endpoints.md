@@ -194,7 +194,9 @@ To check the flow of this function click [here](https://github.com/PRINTR3D/form
 
 
 ## Get Communication Logs
-Retrieves communication between drivers and printer. Implementation of this function can be done like this:
+Retrieves communication logs: sent and received messages between drivers and 3D printer firmware. 
+
+Implementation of this function can be done like this:
 
 ``` js
 
