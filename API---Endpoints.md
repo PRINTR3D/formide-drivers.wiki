@@ -12,6 +12,8 @@ void init(Handle<Object> exports)
 	NODE_SET_METHOD(exports, "pausePrint", PausePrint);
 	NODE_SET_METHOD(exports, "resumePrint", ResumePrint);
 	NODE_SET_METHOD(exports, "stopPrint", StopPrint);
+	NODE_SET_METHOD(exports, "getCommunicationLogs", GetCommunicationLogs);
+        
 }
 ```
 
@@ -189,3 +191,24 @@ Formidriver.stopPrint(serialPortPath, stopGcode, function(err,result)
 ```
 
 To check the flow of this function click [here](https://github.com/PRINTR3D/formide-drivers/wiki/StopPrint).
+
+
+## Get Communication Logs
+Retrieves communication between drivers and printer. Implementation of this function can be done like this:
+
+``` js
+
+// line count: number of latest communication lines to retrieve 
+// skip count: number of lines to skip
+getCommunicationLogs(serialPortPath, lineCount, skipCount, callback(err,result)
+{
+	if(err)
+	{
+		//your error handler
+	}
+	if(result)
+	{
+		//your handler
+	}
+});
+```
